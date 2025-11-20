@@ -1,0 +1,22 @@
+/* .square {
+  border: 3px solid #22cdca;
+  width: 285px;
+  height: 396px;
+  position: relative;
+}
+.square > img:nth-of-type(2) {
+  left: -67px;
+  top: 263px;
+  z-index: 1;
+}
+.square > img:nth-of-type(3) {
+  top: 62px;
+  left: 112px;
+} */
+.line {
+  background: linear-gradient(
+    90deg,
+    #0a3940 0%,
+    rgba(217, 217, 217, 0) 131.45%
+  );
+}

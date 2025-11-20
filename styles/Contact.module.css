@@ -1,0 +1,7 @@
+.line {
+  background: linear-gradient(
+    90deg,
+    #0a3940 0%,
+    rgba(217, 217, 217, 0) 131.45%
+  );
+}
